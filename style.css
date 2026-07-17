@@ -1,0 +1,651 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f4f7fc;
+color:#333;
+}
+
+
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:70px;
+background:#2563eb;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:0 8%;
+z-index:1000;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#fff;
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:#fff;
+font-weight:500;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#ffd43b;
+}
+
+.nav-buttons{
+display:flex;
+gap:10px;
+}
+
+.nav-buttons button{
+padding:10px 18px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+font-weight:600;
+transition:.3s;
+}
+
+#loginBtn{
+background:#fff;
+color:#2563eb;
+}
+
+#signupBtn{
+background:#ffd43b;
+color:#222;
+}
+
+.nav-buttons button:hover{
+transform:scale(1.05);
+}
+
+#menuBtn{
+display:none;
+font-size:28px;
+color:white;
+cursor:pointer;
+}
+
+
+
+.hero{
+margin-top:70px;
+height:450px;
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url("image/banner.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.overlay h1{
+font-size:50px;
+margin-bottom:20px;
+}
+
+.overlay p{
+max-width:700px;
+margin:auto;
+font-size:20px;
+line-height:30px;
+}
+
+.hero-buttons{
+margin-top:30px;
+display:flex;
+justify-content:center;
+gap:20px;
+}
+
+.hero-buttons button{
+padding:15px 30px;
+border:none;
+border-radius:10px;
+font-size:17px;
+cursor:pointer;
+transition:.3s;
+}
+
+#joinMeeting{
+background:#22c55e;
+color:white;
+}
+
+#createMeeting{
+background:#2563eb;
+color:white;
+}
+
+.hero-buttons button:hover{
+transform:translateY(-5px);
+box-shadow:0 10px 20px rgba(0,0,0,.2);
+}
+
+
+
+.container{
+width:90%;
+margin:40px auto;
+display:flex;
+flex-direction:column;
+gap:30px;
+}
+
+.video-section{
+display:grid;
+grid-template-columns:3fr 1fr;
+gap:20px;
+}
+
+.video-box{
+background:#fff;
+padding:20px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.video-box h2{
+margin-bottom:15px;
+color:#2563eb;
+}
+
+.video-screen img{
+width:100%;
+height:450px;
+object-fit:cover;
+border-radius:10px;
+}
+
+.controls{
+margin-top:20px;
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:15px;
+}
+
+.controls button{
+padding:12px 20px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+font-size:15px;
+font-weight:600;
+transition:.3s;
+}
+
+#cameraBtn{
+background:#2563eb;
+color:#fff;
+}
+
+#micBtn{
+background:#22c55e;
+color:#fff;
+}
+
+#screenBtn{
+background:#f59e0b;
+color:#fff;
+}
+
+#endCallBtn{
+background:#ef4444;
+color:#fff;
+}
+
+.controls button:hover{
+transform:scale(1.05);
+}
+
+
+
+.participants{
+background:#fff;
+padding:20px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.participants h2{
+margin-bottom:15px;
+color:#2563eb;
+}
+
+.participants ul{
+list-style:none;
+}
+
+.participants li{
+padding:12px;
+margin-bottom:10px;
+background:#f5f5f5;
+border-radius:8px;
+transition:.3s;
+}
+
+.participants li:hover{
+background:#2563eb;
+color:#fff;
+}
+
+
+
+.chat-section{
+background:#fff;
+padding:20px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.chat-section h2{
+margin-bottom:15px;
+color:#2563eb;
+}
+
+#chatBox{
+height:300px;
+overflow-y:auto;
+border:1px solid #ddd;
+padding:15px;
+border-radius:10px;
+background:#fafafa;
+}
+
+.message{
+padding:10px 15px;
+margin:10px 0;
+border-radius:10px;
+max-width:70%;
+}
+
+.received{
+background:#e5e7eb;
+}
+
+.sent{
+background:#2563eb;
+color:white;
+margin-left:auto;
+}
+
+.chat-input{
+display:flex;
+gap:10px;
+margin-top:15px;
+}
+
+.chat-input input{
+flex:1;
+padding:12px;
+border:1px solid #ddd;
+border-radius:8px;
+}
+
+.chat-input button{
+padding:12px 20px;
+border:none;
+background:#2563eb;
+color:#fff;
+border-radius:8px;
+cursor:pointer;
+}
+
+
+
+.file-section{
+background:#fff;
+padding:20px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.file-section h2{
+margin-bottom:15px;
+color:#2563eb;
+}
+
+.upload-box{
+display:flex;
+gap:15px;
+margin-bottom:20px;
+}
+
+.upload-box input{
+flex:1;
+}
+
+.upload-box button{
+padding:12px 20px;
+background:#22c55e;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+
+.whiteboard-section{
+background:#fff;
+padding:20px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+margin-top:20px;
+}
+
+.whiteboard-section h2{
+margin-bottom:15px;
+color:#2563eb;
+}
+
+#whiteboard{
+width:100%;
+border:2px solid #2563eb;
+border-radius:10px;
+background:#fff;
+}
+
+.board-tools{
+display:flex;
+gap:15px;
+margin-top:15px;
+}
+
+.board-tools button{
+padding:10px 18px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+font-weight:600;
+}
+
+#drawBtn{
+background:#2563eb;
+color:#fff;
+}
+
+#eraseBtn{
+background:#f59e0b;
+color:#fff;
+}
+
+#clearBoard{
+background:#ef4444;
+color:#fff;
+}
+
+.meeting-info{
+background:#fff;
+padding:20px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+margin-top:20px;
+}
+
+.meeting-info h2{
+color:#2563eb;
+margin-bottom:15px;
+}
+
+.info-card p{
+padding:10px 0;
+border-bottom:1px solid #eee;
+font-size:16px;
+}
+
+.online{
+color:green;
+font-weight:bold;
+}
+
+
+.features{
+padding:70px 8%;
+background:#f8fafc;
+}
+
+.features h2{
+text-align:center;
+font-size:40px;
+margin-bottom:40px;
+color:#2563eb;
+}
+
+.feature-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.feature-card{
+background:#fff;
+padding:30px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.feature-card i{
+font-size:45px;
+color:#2563eb;
+margin-bottom:15px;
+}
+
+.feature-card h3{
+margin-bottom:15px;
+}
+
+.feature-card:hover{
+transform:translateY(-10px);
+}
+
+
+.contact{
+padding:70px 8%;
+background:#fff;
+}
+
+.contact h2{
+text-align:center;
+font-size:38px;
+margin-bottom:30px;
+color:#2563eb;
+}
+
+.contact form{
+max-width:700px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+.contact input,
+.contact textarea{
+padding:15px;
+border:1px solid #ddd;
+border-radius:10px;
+font-size:16px;
+}
+
+.contact button{
+padding:15px;
+border:none;
+background:#2563eb;
+color:white;
+font-size:17px;
+border-radius:10px;
+cursor:pointer;
+transition:.3s;
+}
+
+.contact button:hover{
+background:#1d4ed8;
+}
+
+
+
+footer{
+background:#111827;
+color:white;
+text-align:center;
+padding:40px 20px;
+}
+
+.footer-content h2{
+margin-bottom:10px;
+}
+
+.social-icons{
+margin:20px 0;
+}
+
+.social-icons a{
+color:white;
+font-size:28px;
+margin:0 12px;
+transition:.3s;
+}
+
+.social-icons a:hover{
+color:#2563eb;
+}
+
+
+
+@media(max-width:992px){
+
+.video-section{
+grid-template-columns:1fr;
+}
+
+.controls{
+flex-direction:column;
+}
+
+.hero h1{
+font-size:36px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+nav ul{
+display:none;
+}
+
+#menuBtn{
+display:block;
+}
+
+.nav-buttons{
+display:none;
+}
+
+}
+
+@media(max-width:768px){
+
+.container{
+width:95%;
+}
+
+.hero{
+height:350px;
+padding:20px;
+}
+
+.hero-buttons{
+flex-direction:column;
+}
+
+.video-screen img{
+height:250px;
+}
+
+.feature-container{
+grid-template-columns:1fr;
+}
+
+.chat-input{
+flex-direction:column;
+}
+
+.upload-box{
+flex-direction:column;
+}
+
+.board-tools{
+flex-direction:column;
+}
+
+.contact{
+padding:50px 20px;
+}
+
+}
+
+
+.dark{
+background:#0f172a;
+color:white;
+}
+
+.dark nav,
+.dark .video-box,
+.dark .participants,
+.dark .chat-section,
+.dark .file-section,
+.dark .whiteboard-section,
+.dark .meeting-info,
+.dark .feature-card,
+.dark .contact{
+background:#1e293b;
+color:white;
+}
+
+.dark input,
+.dark textarea{
+background:#334155;
+color:white;
+border:none;
+}
+
+.dark footer{
+background:#020617;
+}

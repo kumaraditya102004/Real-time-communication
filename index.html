@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Real-Time Communication Platform</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+
+
+<body>
+
+ NAVBAR  
+
+<nav>
+
+<div class="logo">
+
+<i class="fa-solid fa-video"></i>
+
+MeetHub
+
+</div>
+
+<i class="fa-solid fa-bars" id="menuBtn"></i>
+
+<ul>
+
+<li><a href="#">Home</a></li>
+
+<li><a href="#">Meetings</a></li>
+
+<li><a href="#">Chat</a></li>
+
+<li><a href="#">Files</a></li>
+
+<li><a href="#">Whiteboard</a></li>
+
+<li><a href="#">Contact</a></li>
+
+</ul>
+
+<div class="nav-buttons">
+
+<button id="loginBtn">
+
+<i class="fa-solid fa-right-to-bracket"></i>
+
+Login
+
+</button>
+
+<button id="signupBtn">
+
+<i class="fa-solid fa-user-plus"></i>
+
+Sign Up
+
+</button>
+
+</div>
+
+</nav>
+
+<!--  HERO SECTION  -->
+
+<section class="hero">
+
+<div class="overlay">
+
+<h1>
+
+Real-Time Communication Platform
+
+</h1>
+
+<p>
+
+Join secure video meetings, chat with your team,
+share files and collaborate in real time.
+
+</p>
+
+<div class="hero-buttons">
+
+<button id="joinMeeting">
+
+<i class="fa-solid fa-video"></i>
+
+Join Meeting
+
+</button>
+
+<button id="createMeeting">
+
+<i class="fa-solid fa-circle-plus"></i>
+
+Create Meeting
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!--  MAIN CONTAINER  -->
+
+<div class="container"
+<!-- ================= VIDEO SECTION ================= -->
+
+<div class="video-section">
+
+<div class="video-box">
+
+<h2>
+
+<i class="fa-solid fa-video"></i>
+
+Meeting Room
+
+</h2>
+
+<div class="video-screen">
+
+<img src="image/meeting.jpg" alt="Video Meeting">
+
+</div>
+
+<div class="controls">
+
+<button id="cameraBtn">
+
+<i class="fa-solid fa-camera"></i>
+
+Camera
+
+</button>
+
+<button id="micBtn">
+
+<i class="fa-solid fa-microphone"></i>
+
+Mic
+
+</button>
+
+<button id="screenBtn">
+
+<i class="fa-solid fa-display"></i>
+
+Share Screen
+
+</button>
+
+<button id="endCallBtn">
+
+<i class="fa-solid fa-phone-slash"></i>
+
+End Call
+
+</button>
+
+</div>
+
+</div>
+
+<!--  PARTICIPANTS  -->
+
+<div class="participants">
+
+<h2>
+
+<i class="fa-solid fa-users"></i>
+
+Participants
+
+</h2>
+
+<ul>
+
+<li>🟢 Aditya Kumar</li>
+
+<li>🟢 Pari kumari</li>
+
+<li>🟢 Priya Singh</li>
+
+<li>🟢 Shivam kumar</li>
+
+<li>🟢 sahil kumar</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<!--  CHAT SECTION  -->
+
+<div class="chat-section">
+
+<h2>
+
+<i class="fa-solid fa-comments"></i>
+
+Live Chat
+
+</h2>
+
+<div id="chatBox">
+
+<div class="message received">
+
+<strong>Rahul:</strong>
+
+Hello Everyone 👋
+
+</div>
+
+<div class="message sent">
+
+<strong>You:</strong>
+
+Hi Team 😊
+
+</div>
+
+</div>
+
+<div class="chat-input">
+
+<input
+type="text"
+id="messageInput"
+placeholder="Type your message...">
+
+<button id="sendBtn">
+
+<i class="fa-solid fa-paper-plane"></i>
+
+Send
+
+</button>
+
+</div>
+
+</div>
+<!-- FILE SHARING  -->
+
+<div class="file-section">
+
+<h2>
+
+<i class="fa-solid fa-folder-open"></i>
+
+File Sharing
+
+</h2>
+
+<div class="upload-box">
+
+<input
+type="file"
+id="fileUpload">
+
+<button id="uploadBtn">
+
+<i class="fa-solid fa-upload"></i>
+
+Upload File
+
+</button>
+
+</div>
+
+<div id="fileList">
+
+<p>No files uploaded.</p>
+
+</div>
+
+</div>
+
+<!-- WHITEBOARD  -->
+
+<div class="whiteboard-section">
+
+<h2>
+
+<i class="fa-solid fa-pen"></i>
+
+Whiteboard
+
+</h2>
+
+<canvas
+id="whiteboard"
+width="900"
+height="400">
+
+</canvas>
+
+<div class="board-tools">
+
+<button id="drawBtn">
+
+✏ Draw
+
+</button>
+
+<button id="eraseBtn">
+
+🧹 Eraser
+
+</button>
+
+<button id="clearBoard">
+
+🗑 Clear
+
+</button>
+
+</div>
+
+</div>
+
+<!-- MEETING DETAILS  -->
+
+<div class="meeting-info">
+
+<h2>
+
+<i class="fa-solid fa-circle-info"></i>
+
+Meeting Information
+
+</h2>
+
+<div class="info-card">
+
+<p>
+
+<b>Meeting ID :</b>
+
+123-456-789
+
+</p>
+
+<p>
+
+<b>Host :</b>
+
+Aditya Kumar
+
+</p>
+
+<p>
+
+<b>Status :</b>
+
+<span class="online">
+
+🟢 Live
+
+</span>
+
+</p>
+
+<p>
+
+<b>Duration :</b>
+
+<span id="meetingTime">
+
+00:00:00
+
+</span>
+
+</p>
+
+</div>
+
+</div>
+<!--  FEATURES  -->
+
+<section class="features">
+
+<h2>Platform Features</h2>
+
+<div class="feature-container">
+
+<div class="feature-card">
+
+<i class="fa-solid fa-video"></i>
+
+<h3>HD Video Call</h3>
+
+<p>
+High-quality video meetings with your team.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<i class="fa-solid fa-comments"></i>
+
+<h3>Live Chat</h3>
+
+<p>
+Send instant messages during meetings.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<i class="fa-solid fa-file-arrow-up"></i>
+
+<h3>File Sharing</h3>
+
+<p>
+Upload and share files securely.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<i class="fa-solid fa-chalkboard"></i>
+
+<h3>Whiteboard</h3>
+
+<p>
+Collaborate with an interactive whiteboard.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<i class="fa-solid fa-display"></i>
+
+<h3>Screen Sharing</h3>
+
+<p>
+Share your screen with participants.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<i class="fa-solid fa-lock"></i>
+
+<h3>Secure Meetings</h3>
+
+<p>
+Protected meetings with authentication.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!--  CONTACT  -->
+
+<section class="contact">
+
+<h2>Contact Us</h2>
+
+<form>
+
+<input
+type="text"
+placeholder="Your Name"
+required>
+
+<input
+type="email"
+placeholder="Your Email"
+required>
+
+<textarea
+rows="5"
+placeholder="Write your message..."
+required></textarea>
+
+<button type="submit">
+
+<i class="fa-solid fa-paper-plane"></i>
+
+Send Message
+
+</button>
+
+</form>
+
+</section>
+
+<!--  FOOTER  -->
+
+<footer>
+
+<div class="footer-content">
+
+<h2>MeetHub</h2>
+
+<p>
+
+Real-Time Communication Platform
+
+</p>
+
+<div class="social-icons">
+
+<a href="#"><i class="fab fa-facebook"></i></a>
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+<a href="#"><i class="fab fa-linkedin"></i></a>
+
+<a href="#"><i class="fab fa-github"></i></a>
+
+<a href="#"><i class="fab fa-x-twitter"></i></a>
+
+</div>
+
+<p>
+
+© 2026 Aditya Kumar | All Rights Reserved
+
+</p>
+
+</div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
